@@ -5,9 +5,12 @@ jobs:
     first-job:
         runs-on: ubuntu-latest
         steps:
+        - name: Checkout
+          uses: actions/checkout@v7.0.1
+
         - name: Welcome message
           run: echo "Welcome to the GitHub Actions workflow!"
-          
+
         - name: List files in the repository
           run: ls -la
 
