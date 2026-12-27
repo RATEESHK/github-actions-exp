@@ -1,0 +1,15 @@
+name: Initial Github Workflow Job
+on: push
+
+jobs:
+    first-job:
+        runs-on: ubuntu-latest
+        steps:
+        - name: Welcome message
+          run: echo "Welcome to the GitHub Actions workflow!"
+          
+        - name: List files in the repository
+          run: ls -la
+
+        - name: Read file content
+          run: cat README.md
