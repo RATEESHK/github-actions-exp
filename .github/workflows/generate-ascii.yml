@@ -1,4 +1,4 @@
-name: Initial Github Workflow Job
+name: Generate ASCII Artwork
 on: push
 
 jobs:
