@@ -8,11 +8,17 @@ jobs:
         - name: Checkout
           uses: actions/checkout@v7.0.1
 
-        - name: Welcome message
-          run: echo "Welcome to the GitHub Actions workflow!"
+        - name: Welcome message List files in the repository
+          run: |
+            echo "Welcome to the GitHub Actions workflow!"
+            ls -ltra
+            cat README.md
 
-        - name: List files in the repository
-          run: ls -la
+        - name: Generate ASCII Artwork
+          run: cowsay -f dragon "Hello from GitHub Actions!" >> ascii_art.txt
 
-        - name: Read file content
-          run: cat README.md
+        # - name: List files in the repository
+        #   run: ls -la
+
+        # - name: Read file content
+        #   run: cat README.md
