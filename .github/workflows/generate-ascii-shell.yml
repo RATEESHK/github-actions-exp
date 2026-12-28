@@ -1,0 +1,15 @@
+name: ASCII Artwork Shell
+on: push
+
+jobs:
+    ascii-shell-job:
+        runs-on: ubuntu-latest
+        steps:
+        - name: Checkout
+          uses: actions/checkout@v7.0.1
+
+        - name: List Repo files
+          run: ls -ltra
+
+        - name: Run ASCII Shell Script
+          run: ./ascii-script.sh
